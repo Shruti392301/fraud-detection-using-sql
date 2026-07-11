@@ -9,7 +9,7 @@ Instead of machine learning, it uses advanced SQL techniques to simulate real-wo
 
 The system detects the following fraud patterns:
 
-Velocity Fraud → Too many transactions in a short time
+-- Velocity Fraud → Too many transactions in a short time
 Geographic Impossibility → Different cities within 60 minutes
 Transaction Spike → Sudden 5x increase in activity
 High Amount Fraud → Unusually large transactions
