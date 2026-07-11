@@ -39,8 +39,12 @@ The system detects the following fraud patterns:
 
 
 🚀 Use Cases
-Banking fraud detection systems
-Payment gateway monitoring
-Risk analysis in fintech
-Transaction anomaly detection
-Account takeover detection
+   Banking fraud detection systems
+   
+   Payment gateway monitoring
+   
+   Risk analysis in fintech
+  
+   Transaction anomaly detection
+   
+   Account takeover detection
