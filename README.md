@@ -20,7 +20,7 @@ The system detects the following fraud patterns:
 9. Shared Card Fraud → One card used by multiple users
 10. Night Transactions → Activity during 0–4 AM
 11. Risky Merchant Transactions → Crypto, betting, gambling
-12.Sudden Amount Jump → Amount increases 5x from previous
+12. Sudden Amount Jump → Amount increases 5x from previous
 
 👉 A user may appear multiple times if flagged under multiple fraud categories.
 
