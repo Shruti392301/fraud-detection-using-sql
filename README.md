@@ -1,10 +1,10 @@
 # 🚨 SQL Fraud Detection System
-📌 Project Overview
+## 📌 Project Overview
 
 This project builds a rule-based fraud detection system using SQL to identify suspicious user behavior in transaction data.
 Instead of machine learning, it uses advanced SQL techniques to simulate real-world fraud detection used in banking and fintech systems.
 
- Fraud Detection Patterns
+ ## Fraud Detection Patterns
 
 The system detects the following fraud patterns:
 
@@ -23,7 +23,7 @@ The system detects the following fraud patterns:
 
  A user may appear multiple times if flagged under multiple fraud categories.
 
- Skills Demonstrated
+ ## Skills Demonstrated
 
     SQL (Advanced Level)
 
@@ -38,7 +38,7 @@ The system detects the following fraud patterns:
     Fraud Detection Logic
 
 
- Use Cases
+ ## Use Cases
    * Banking fraud detection systems
 
    * Payment gateway monitoring
