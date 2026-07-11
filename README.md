@@ -9,18 +9,18 @@ Instead of machine learning, it uses advanced SQL techniques to simulate real-wo
 
 The system detects the following fraud patterns:
 
--- Velocity Fraud → Too many transactions in a short time
-Geographic Impossibility → Different cities within 60 minutes
-Transaction Spike → Sudden 5x increase in activity
-High Amount Fraud → Unusually large transactions
-Failed Transaction Abuse → Repeated failed attempts
-Round Number Fraud → Suspicious amounts like 9999, 19999
-Unusual City Usage → Rare or first-time locations
-Multiple Cards Usage → One user using many cards
-Shared Card Fraud → One card used by multiple users
-Night Transactions → Activity during 0–4 AM
-Risky Merchant Transactions → Crypto, betting, gambling
-Sudden Amount Jump → Amount increases 5x from previous
+1. Velocity Fraud → Too many transactions in a short time
+2. Geographic Impossibility → Different cities within 60 minutes
+3. Transaction Spike → Sudden 5x increase in activity
+4. High Amount Fraud → Unusually large transactions
+5. Failed Transaction Abuse → Repeated failed attempts
+6. Round Number Fraud → Suspicious amounts like 9999, 19999
+7. Unusual City Usage → Rare or first-time locations
+8. Multiple Cards Usage → One user using many cards
+9. Shared Card Fraud → One card used by multiple users
+10. Night Transactions → Activity during 0–4 AM
+11. Risky Merchant Transactions → Crypto, betting, gambling
+12.Sudden Amount Jump → Amount increases 5x from previous
 
 👉 A user may appear multiple times if flagged under multiple fraud categories.
 
