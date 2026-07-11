@@ -25,12 +25,20 @@ The system detects the following fraud patterns:
 👉 A user may appear multiple times if flagged under multiple fraud categories.
 
 🛠 Skills Demonstrated
+
 SQL (Advanced Level)
+
 Common Table Expressions (CTEs)
+
 Window Functions (LAG)
+
 Aggregations & Filtering
+
 Time-based Analysis
+
 Fraud Detection Logic
+
+
 🚀 Use Cases
 Banking fraud detection systems
 Payment gateway monitoring
